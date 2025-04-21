@@ -42,13 +42,16 @@ Click the download button to save it to your computer
 #**Training Modules**
 
 1. [Introduction to Ransomware](https://github.com/CameronProvost/Capstone/blob/main/IntrotoRansomware.zip)
+
 Understand what ransomware is, the history behind it, and why small businesses are often targeted. Learn about different types of attacks and how they can impact your operations, finances, and reputation.
 
-2. [Recognizing Phishing Emails](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-2)
-Learn how to identify suspicious emails, recognize fake senders and links, and avoid falling for common phishing scams. Includes interactive examples and best practices for handling suspicious emails.
+2. [Recognizing Phishing Emails](https://github.com/CameronProvost/Capstone/blob/main/PhishingEmails.zip)
 
-3. [Social Engineering and Insider Threats](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-3)
-Explore how attackers manipulate trust to gain access to systems and data. This module covers real-life examples of social engineering and how to prevent it, especially in small business environments.
+Learn how to identify suspicious emails, recognize fake senders and links, and avoid falling for common phishing scams. 
+
+3. [Social Engineering and Insider Threats](https://github.com/CameronProvost/Capstone/blob/main/Social%20Engineering.zip)
+
+Explore how attackers manipulate trust to gain access to systems and data. This module covers  examples of social engineering and how to prevent it, especially in small business environments.
 
 4. [Secure Password Practices and MFA](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-4)
 Discover what makes a strong password, the dangers of reusing passwords, and how multi-factor authentication (MFA) enhances security. Includes tools and tips for managing passwords safely.
@@ -56,14 +59,18 @@ Discover what makes a strong password, the dangers of reusing passwords, and how
 5. [Incident Response and Reporting](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-5)
 Know what to do if your business experiences a ransomware attack. Learn the proper steps to respond, report incidents, and reduce the risk of future attacks through documentation and awareness.
 
-6. [Secure Network Practices](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-6)
+6. [Secure Network Practices](https://github.com/CameronProvost/Capstone/blob/main/SecureNetworkPractices.zip)
+
 Understand the importance of secure Wi-Fi, VPNs, role-based access control, and keeping software up-to-date. Learn how these practices help protect your business network from attackers.
 
-7. [Common Vulnerabilities and Exploits in Small Businesses](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-7)
+7. [Common Vulnerabilities and Exploits in Small Businesses](https://github.com/CameronProvost/Capstone/blob/main/Common%20Vulnerabilities%20and%20Exploits%20in%20Small%20Businesses.zip)
+
 Identify weaknesses that ransomware attackers often exploit, including outdated software, default device credentials, and unpatched systems. Learn how to recognize and fix these vulnerabilities.
 
-8. [Physical Security](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-8)
-Protect your physical environment by preventing unauthorized access to workstations, defending against USB drop attacks, and securely disposing of old devices. Explore layered security techniques.
+8. [Physical Security](https://github.com/CameronProvost/Capstone/blob/main/PhysicalSecurity.zip)
 
-9. [Awareness of Impact on Small Businesses](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-9)
-Learn the full scope of how ransomware can damage a small business — including real-world examples. This module highlights how every employee plays a role in risk mitigation.
+Protect your physical environment by preventing unauthorized access to workstations, defending against USB drop attacks, and explore layered security techniques.
+
+9. [Awareness of Impact on Small Businesses](https://github.com/CameronProvost/Capstone/blob/main/Awareness%20of%20Impact%20on%20Small%20Businesses.zip)
+
+Learn the full scope of how ransomware can damage a small business including examples. This module highlights how every employee plays a role in risk mitigation.
