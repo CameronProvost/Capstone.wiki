@@ -11,7 +11,7 @@ Each module below is designed to be downloaded, unzipped, and launched locally v
 
 # How To Use The Modules 
 
- 1. Download the Module
+** 1. Download the Module**
 
 Locate the ```.zip``` file for the training topic you wish to complete
 
@@ -19,21 +19,23 @@ Locate the ```.zip``` file for the training topic you wish to complete
 Click the download button to save it to your computer
 
 
- 2. Extract the Files
+** 2. Extract the Files**
 
 * Once downloaded, right-click on the ```.zip``` file
 * Select “Extract All” from the menu
 * In the window that appears, confirm the destination and click “Extract”
 
-3. Launch the Training Module
+**3. Launch the Training Module**
 
 * Open the folder you just extracted
 * Look for the file named ```index.html```
 * Double-click ```index.html``` this will launch the training module in your default web browser
 
 
-4. Interact With the Module
+**4. Interact With the Module**
 
 * When the module opens, click the Play icon to begin
 * Use the blue navigation buttons or the arrow icons in the black navigation bar located in the bottom-left corner to move between slides
+
+
 
