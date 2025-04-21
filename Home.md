@@ -13,7 +13,7 @@ Each module below is designed to be downloaded, unzipped, and launched locally v
 
 **1. Download the Module**
 
-Locate the ```.zip``` file for the training topic you wish to complete
+Click the links below to locate the ```.zip``` file for the training topic you wish to complete
 
 
 Click the download button to save it to your computer
