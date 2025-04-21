@@ -41,7 +41,7 @@ Click the download button to save it to your computer
 
 #**Training Modules**
 
-1. [Introduction to Ransomware](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-1)
+1. [Introduction to Ransomware](https://github.com/CameronProvost/Capstone/blob/main/IntrotoRansomware.zip)
 Understand what ransomware is, the history behind it, and why small businesses are often targeted. Learn about different types of attacks and how they can impact your operations, finances, and reputation.
 
 2. [Recognizing Phishing Emails](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-2)
