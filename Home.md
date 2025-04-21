@@ -11,7 +11,7 @@ Each module below is designed to be downloaded, unzipped, and launched locally v
 
 # How To Use The Modules 
 
-** 1. Download the Module**
+**1. Download the Module**
 
 Locate the ```.zip``` file for the training topic you wish to complete
 
@@ -19,7 +19,7 @@ Locate the ```.zip``` file for the training topic you wish to complete
 Click the download button to save it to your computer
 
 
-** 2. Extract the Files**
+**2. Extract the Files**
 
 * Once downloaded, right-click on the ```.zip``` file
 * Select “Extract All” from the menu
@@ -53,10 +53,12 @@ Learn how to identify suspicious emails, recognize fake senders and links, and a
 
 Explore how attackers manipulate trust to gain access to systems and data. This module covers  examples of social engineering and how to prevent it, especially in small business environments.
 
-4. [Secure Password Practices and MFA](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-4)
+4. [Secure Password Practices and MFA](https://github.com/CameronProvost/Capstone/blob/main/MFA.zip)
+
 Discover what makes a strong password, the dangers of reusing passwords, and how multi-factor authentication (MFA) enhances security. Includes tools and tips for managing passwords safely.
 
-5. [Incident Response and Reporting](https://github.com/CameronProvost/Capstone/wiki/Home/_edit#link-to-module-5)
+5. [Incident Response and Reporting](https://github.com/CameronProvost/Capstone/blob/main/Incident%20Response.zip)
+
 Know what to do if your business experiences a ransomware attack. Learn the proper steps to respond, report incidents, and reduce the risk of future attacks through documentation and awareness.
 
 6. [Secure Network Practices](https://github.com/CameronProvost/Capstone/blob/main/SecureNetworkPractices.zip)
